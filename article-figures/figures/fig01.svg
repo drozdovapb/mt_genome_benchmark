@@ -6,9 +6,9 @@
    viewBox="0 0 515.90553 375.14942"
    version="1.1"
    id="svg712"
-   sodipodi:docname="12112026_fig01.svg"
+   sodipodi:docname="fig01.svg"
    inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
-   inkscape:export-filename="fig01_ed.png"
+   inkscape:export-filename="fig01.png"
    inkscape:export-xdpi="300"
    inkscape:export-ydpi="300"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -31,15 +31,15 @@
      fit-margin-left="1"
      fit-margin-right="1"
      fit-margin-bottom="1"
-     inkscape:zoom="0.70710677"
-     inkscape:cx="131.52186"
-     inkscape:cy="264.45794"
+     inkscape:zoom="0.99999996"
+     inkscape:cx="418.50002"
+     inkscape:cy="204.00001"
      inkscape:window-width="1920"
-     inkscape:window-height="1020"
+     inkscape:window-height="1031"
      inkscape:window-x="0"
-     inkscape:window-y="1080"
+     inkscape:window-y="25"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g175"
+     inkscape:current-layer="svg712"
      showguides="true"
      inkscape:guide-bbox="true" />
   <defs
@@ -3016,7 +3016,7 @@
        style="font-size:18px;font-family:'Nimbus Sans'"
        textLength="50.080002"
        lengthAdjust="spacingAndGlyphs"
-       id="text542">10000</text>
+       id="text542">10,000</text>
     <polyline
        points="409.66,655.88 695.67,655.88 "
        style="stroke:#999999;stroke-width:1.71;stroke-linecap:butt"
@@ -3068,7 +3068,7 @@
        style="font-size:18px;font-family:'Nimbus Sans'"
        textLength="50.080002"
        lengthAdjust="spacingAndGlyphs"
-       id="text556">10000</text>
+       id="text556">10,000</text>
     <polyline
        points="753.55,655.88 1039.55,655.88 "
        style="stroke:#999999;stroke-width:1.71;stroke-linecap:butt"
@@ -3120,7 +3120,7 @@
        style="font-size:18px;font-family:'Nimbus Sans'"
        textLength="50.080002"
        lengthAdjust="spacingAndGlyphs"
-       id="text570">10000</text>
+       id="text570">10,000</text>
     <polyline
        points="65.78,326.44 351.78,326.44 "
        style="stroke:#999999;stroke-width:1.71;stroke-linecap:butt"
@@ -3172,7 +3172,7 @@
        style="font-size:18px;font-family:'Nimbus Sans'"
        textLength="50.080002"
        lengthAdjust="spacingAndGlyphs"
-       id="text584">10000</text>
+       id="text584">10,000</text>
     <polyline
        points="409.66,326.44 695.67,326.44 "
        style="stroke:#999999;stroke-width:1.71;stroke-linecap:butt"
@@ -3224,7 +3224,7 @@
        style="font-size:18px;font-family:'Nimbus Sans'"
        textLength="50.080002"
        lengthAdjust="spacingAndGlyphs"
-       id="text598">10000</text>
+       id="text598">10,000</text>
     <polyline
        points="753.55,326.44 1039.55,326.44 "
        style="stroke:#999999;stroke-width:1.71;stroke-linecap:butt"
@@ -3276,7 +3276,7 @@
        style="font-size:18px;font-family:'Nimbus Sans'"
        textLength="50.080002"
        lengthAdjust="spacingAndGlyphs"
-       id="text612">10000</text>
+       id="text612">10,000</text>
     <polyline
        points="753.55,326.44 753.55,41.88 "
        style="stroke:#999999;stroke-width:1.71;stroke-linecap:butt"
